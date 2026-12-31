@@ -6,14 +6,15 @@
     "description": "Nine days from Seattle to southern Utah: Moab parks and river time, then Zion, with an Antelope Canyon day trip before the drive home.",
     "heroImage": "images/delicate-arch.jpg",
     "heroImageAlt": "Delicate Arch in Arches National Park",
-    "lastUpdated": "2026-12-30",
+    "lastUpdated": "2026-12-31",
     "calendarYear": 2027,
     "calendarMonth": 4,
     "startPlace": "Seattle"
   },
   "reminders": [
     "Friday, April 2: leave Seattle around 3 pm for Boise.",
-    "Saturday stay in Moab is Fairfield by Marriott Inn & Suites Moab, with free breakfast.",
+    "Moab hotel is booked: Hyatt Place Moab.",
+    "La Verkin hotel is booked: Holiday Inn La Verkin Zion Park by IHG.",
     "Sunday, April 4: camping at Kayenta Campground in Dead Horse Point State Park is optional.",
     "Angels Landing needs a permit past Scout Lookout. Get it on Recreation.gov before the hike.",
     {
@@ -64,15 +65,15 @@
         "time": "~8.5 hrs"
       },
       "hotel": {
-        "name": "Fairfield by Marriott Inn & Suites Moab",
-        "note": "Free breakfast",
-        "link": "https://expe.onelink.me/hnLd/oxn302vm"
+        "name": "Hyatt Place Moab",
+        "note": "Booked",
+        "link": ""
       },
       "activities": [
         "Full drive day from Boise to Moab.",
         "Check in and rest for the park days ahead."
       ],
-      "notes": "Overnight in Moab. Free breakfast at the hotel.",
+      "notes": "Overnight in Moab.",
       "camping": null,
       "image": "images/placeholder-drive.svg",
       "imageAlt": "Placeholder photo for the drive to Moab",
@@ -86,9 +87,9 @@
       "title": "Moab — Arches + Dead Horse Point / Canyonlands overlooks",
       "drive": null,
       "hotel": {
-        "name": "Fairfield by Marriott Inn & Suites Moab",
-        "note": "Free breakfast. Stay in Moab unless camping.",
-        "link": "https://expe.onelink.me/hnLd/oxn302vm"
+        "name": "Hyatt Place Moab",
+        "note": "Booked. Stay in Moab unless camping.",
+        "link": ""
       },
       "activities": [
         "Arches National Park.",
@@ -108,9 +109,9 @@
       "title": "Moab — Rope Swing + Jeep/UTV tour",
       "drive": null,
       "hotel": {
-        "name": "Fairfield by Marriott Inn & Suites Moab",
-        "note": "Free breakfast",
-        "link": "https://expe.onelink.me/hnLd/oxn302vm"
+        "name": "Hyatt Place Moab",
+        "note": "Booked",
+        "link": ""
       },
       "activities": [
         "Rope swing.",
@@ -130,9 +131,9 @@
       "title": "Moab — Colorado River rafting or full day Canyonlands",
       "drive": null,
       "hotel": {
-        "name": "Fairfield by Marriott Inn & Suites Moab",
-        "note": "Free breakfast",
-        "link": "https://expe.onelink.me/hnLd/oxn302vm"
+        "name": "Hyatt Place Moab",
+        "note": "Booked",
+        "link": ""
       },
       "activities": [
         "Colorado River rafting, or a full day in Canyonlands."
@@ -155,8 +156,8 @@
         "time": ""
       },
       "hotel": {
-        "name": "Holiday Inn La Verkin – Zion Park by IHG",
-        "note": "Stay near Zion",
+        "name": "Holiday Inn La Verkin Zion Park by IHG",
+        "note": "Booked. Stay near Zion",
         "link": "https://expe.onelink.me/hnLd/u3l0mttp"
       },
       "activities": [
@@ -178,8 +179,8 @@
       "title": "Zion National Park — Angels Landing + other hikes",
       "drive": null,
       "hotel": {
-        "name": "Holiday Inn La Verkin – Zion Park by IHG",
-        "note": "Stay in La Verkin",
+        "name": "Holiday Inn La Verkin Zion Park by IHG",
+        "note": "Booked. Stay in La Verkin",
         "link": "https://expe.onelink.me/hnLd/u3l0mttp"
       },
       "activities": [
@@ -204,8 +205,8 @@
         "time": ""
       },
       "hotel": {
-        "name": "Holiday Inn La Verkin – Zion Park by IHG",
-        "note": "Return to La Verkin",
+        "name": "Holiday Inn La Verkin Zion Park by IHG",
+        "note": "Booked. Return to La Verkin",
         "link": "https://expe.onelink.me/hnLd/u3l0mttp"
       },
       "activities": [
