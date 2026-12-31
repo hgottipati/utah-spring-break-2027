@@ -1,0 +1,263 @@
+{
+  "trip": {
+    "title": "Utah Spring Break Road Trip 2027",
+    "dates": "April 2–10, 2027",
+    "group": "3 families from Seattle",
+    "description": "Nine days from Seattle to southern Utah: Moab parks and river time, then Zion, with an Antelope Canyon day trip before the drive home.",
+    "heroImage": "images/delicate-arch.jpg",
+    "heroImageAlt": "Delicate Arch in Arches National Park",
+    "lastUpdated": "2026-12-30",
+    "calendarYear": 2027,
+    "calendarMonth": 4,
+    "startPlace": "Seattle"
+  },
+  "reminders": [
+    "Friday, April 2: leave Seattle around 3 pm for Boise.",
+    "Saturday stay in Moab is Fairfield by Marriott Inn & Suites Moab, with free breakfast.",
+    "Sunday, April 4: camping at Kayenta Campground in Dead Horse Point State Park is optional.",
+    "Angels Landing needs a permit past Scout Lookout. Get it on Recreation.gov before the hike.",
+    {
+      "textBefore": "4th grade kids do not need a park pass. Get it from ",
+      "link": "https://everykidoutdoors.gov/index.htm",
+      "linkLabel": "Every Kid Outdoors",
+      "textAfter": ". How to get it: complete the short activity on the Every Kid Outdoors pass page and print the paper voucher. Bring the printed voucher to a participating federal site to exchange for a physical pass. Digital copies on a phone are often not accepted for exchanges."
+    },
+    "Thursday is Zion. Friday is Antelope Canyon in Page, AZ, with optional Horseshoe Bend, then back to La Verkin.",
+    "Saturday, April 10: optional quick Bryce stop only if you leave early."
+  ],
+  "days": [
+    {
+      "id": "apr-2",
+      "date": "Fri Apr 2",
+      "isoDate": "2027-04-02",
+      "place": "Boise",
+      "title": "Seattle → Boise",
+      "drive": {
+        "route": "Seattle → Boise",
+        "distance": "~495 mi",
+        "time": "7.5–8.5 hrs"
+      },
+      "hotel": {
+        "name": "Hotel of choice",
+        "note": "Overnight in Boise",
+        "link": ""
+      },
+      "activities": [
+        "Leave Seattle around 3 pm.",
+        "Drive to Boise and overnight."
+      ],
+      "notes": "",
+      "camping": null,
+      "image": "images/placeholder-drive.svg",
+      "imageAlt": "Placeholder photo for the drive to Boise",
+      "imageHint": "Replace with a Boise or travel-day photo"
+    },
+    {
+      "id": "apr-3",
+      "date": "Sat Apr 3",
+      "isoDate": "2027-04-03",
+      "place": "Moab",
+      "title": "Boise → Moab",
+      "drive": {
+        "route": "Boise → Moab",
+        "distance": "~573 mi",
+        "time": "~8.5 hrs"
+      },
+      "hotel": {
+        "name": "Fairfield by Marriott Inn & Suites Moab",
+        "note": "Free breakfast",
+        "link": "https://expe.onelink.me/hnLd/oxn302vm"
+      },
+      "activities": [
+        "Full drive day from Boise to Moab.",
+        "Check in and rest for the park days ahead."
+      ],
+      "notes": "Overnight in Moab. Free breakfast at the hotel.",
+      "camping": null,
+      "image": "images/placeholder-drive.svg",
+      "imageAlt": "Placeholder photo for the drive to Moab",
+      "imageHint": "Replace with a Moab arrival photo"
+    },
+    {
+      "id": "apr-4",
+      "date": "Sun Apr 4",
+      "isoDate": "2027-04-04",
+      "place": "Moab",
+      "title": "Moab — Arches + Dead Horse Point / Canyonlands overlooks",
+      "drive": null,
+      "hotel": {
+        "name": "Fairfield by Marriott Inn & Suites Moab",
+        "note": "Free breakfast. Stay in Moab unless camping.",
+        "link": "https://expe.onelink.me/hnLd/oxn302vm"
+      },
+      "activities": [
+        "Arches National Park.",
+        "Dead Horse Point and Canyonlands overlooks."
+      ],
+      "notes": "",
+      "camping": "Optional camping at Kayenta Campground, Dead Horse Point State Park.",
+      "image": "images/dead-horse-point.jpg",
+      "imageAlt": "Dead Horse Point overlook",
+      "imageHint": ""
+    },
+    {
+      "id": "apr-5",
+      "date": "Mon Apr 5",
+      "isoDate": "2027-04-05",
+      "place": "Moab",
+      "title": "Moab — Rope Swing + Jeep/UTV tour",
+      "drive": null,
+      "hotel": {
+        "name": "Fairfield by Marriott Inn & Suites Moab",
+        "note": "Free breakfast",
+        "link": "https://expe.onelink.me/hnLd/oxn302vm"
+      },
+      "activities": [
+        "Rope swing.",
+        "Jeep or UTV tour."
+      ],
+      "notes": "",
+      "camping": null,
+      "image": "images/placeholder-adventure.svg",
+      "imageAlt": "Placeholder photo for rope swing and Jeep day",
+      "imageHint": "Replace with a rope swing or Jeep tour photo"
+    },
+    {
+      "id": "apr-6",
+      "date": "Tue Apr 6",
+      "isoDate": "2027-04-06",
+      "place": "Moab",
+      "title": "Moab — Colorado River rafting or full day Canyonlands",
+      "drive": null,
+      "hotel": {
+        "name": "Fairfield by Marriott Inn & Suites Moab",
+        "note": "Free breakfast",
+        "link": "https://expe.onelink.me/hnLd/oxn302vm"
+      },
+      "activities": [
+        "Colorado River rafting, or a full day in Canyonlands."
+      ],
+      "notes": "",
+      "camping": null,
+      "image": "images/mesa-arch.jpg",
+      "imageAlt": "Mesa Arch in Canyonlands National Park",
+      "imageHint": ""
+    },
+    {
+      "id": "apr-7",
+      "date": "Wed Apr 7",
+      "isoDate": "2027-04-07",
+      "place": "La Verkin",
+      "title": "Moab → Capitol Reef → La Verkin",
+      "drive": {
+        "route": "Moab → Capitol Reef (short stop) → La Verkin",
+        "distance": "~325 mi",
+        "time": ""
+      },
+      "hotel": {
+        "name": "Holiday Inn La Verkin – Zion Park by IHG",
+        "note": "Stay near Zion",
+        "link": "https://expe.onelink.me/hnLd/u3l0mttp"
+      },
+      "activities": [
+        "Leave Moab.",
+        "Short stop at Capitol Reef.",
+        "Continue to La Verkin."
+      ],
+      "notes": "Short stop at Capitol Reef, then overnight in La Verkin.",
+      "camping": null,
+      "image": "images/placeholder-canyon.svg",
+      "imageAlt": "Placeholder photo for Capitol Reef and the drive to La Verkin",
+      "imageHint": "Replace with a Capitol Reef photo"
+    },
+    {
+      "id": "apr-8",
+      "date": "Thu Apr 8",
+      "isoDate": "2027-04-08",
+      "place": "Zion",
+      "title": "Zion National Park — Angels Landing + other hikes",
+      "drive": null,
+      "hotel": {
+        "name": "Holiday Inn La Verkin – Zion Park by IHG",
+        "note": "Stay in La Verkin",
+        "link": "https://expe.onelink.me/hnLd/u3l0mttp"
+      },
+      "activities": [
+        "Angels Landing — permit required via Recreation.gov.",
+        "Other Zion hikes."
+      ],
+      "notes": "Stay in La Verkin. Angels Landing permit is required past Scout Lookout.",
+      "camping": null,
+      "image": "images/angels-landing.jpg",
+      "imageAlt": "Angels Landing trail in Zion National Park",
+      "imageHint": ""
+    },
+    {
+      "id": "apr-9",
+      "date": "Fri Apr 9",
+      "isoDate": "2027-04-09",
+      "place": "Page",
+      "title": "Day trip to Antelope Canyon + optional Horseshoe Bend",
+      "drive": {
+        "route": "La Verkin → Page, AZ → La Verkin",
+        "distance": "",
+        "time": ""
+      },
+      "hotel": {
+        "name": "Holiday Inn La Verkin – Zion Park by IHG",
+        "note": "Return to La Verkin",
+        "link": "https://expe.onelink.me/hnLd/u3l0mttp"
+      },
+      "activities": [
+        "Antelope Canyon in Page, AZ.",
+        "Optional Horseshoe Bend."
+      ],
+      "notes": "Day trip. Return to La Verkin the same night.",
+      "camping": null,
+      "image": "images/placeholder-canyon.svg",
+      "imageAlt": "Placeholder photo for Antelope Canyon",
+      "imageHint": "Replace with an Antelope Canyon or Horseshoe Bend photo"
+    },
+    {
+      "id": "apr-10",
+      "date": "Sat Apr 10",
+      "isoDate": "2027-04-10",
+      "place": "Seattle",
+      "title": "Depart for Seattle",
+      "drive": {
+        "route": "La Verkin → Seattle",
+        "distance": "",
+        "time": ""
+      },
+      "hotel": null,
+      "activities": [
+        "Begin the drive home to Seattle.",
+        "Optional quick Bryce stop if leaving early."
+      ],
+      "notes": "",
+      "camping": null,
+      "image": "images/placeholder-drive.svg",
+      "imageAlt": "Placeholder photo for the drive home",
+      "imageHint": "Replace with a Bryce or travel-home photo"
+    }
+  ],
+  "comments": {
+    "heading": "Trip comments",
+    "intro": "General notes for the whole trip. Use the highlighted comment box on each day to talk about that day’s plan.",
+    "dayHeading": "Comments for this day",
+    "dayIntro": "Ask a question, suggest a change, or confirm plans for this day.",
+    "giscus": {
+      "repo": "hgottipati/utah-spring-break-2027",
+      "repoId": "R_kgDOWpj6Sw",
+      "category": "Announcements",
+      "categoryId": "DIC_kwDOWpj6S84DO4Cy",
+      "mapping": "specific",
+      "strict": "1",
+      "reactionsEnabled": "1",
+      "emitMetadata": "0",
+      "inputPosition": "bottom",
+      "theme": "light",
+      "lang": "en"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Photo placeholder">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f6e4c8"/>
+      <stop offset="50%" stop-color="#d9895b"/>
+      <stop offset="100%" stop-color="#9a4030"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#sky)"/>
+  <ellipse cx="980" cy="120" rx="70" ry="70" fill="#f7e2b8" opacity="0.85"/>
+  <path d="M0 390 L160 300 L280 360 L470 220 L620 330 L790 210 L980 340 L1200 270 L1200 675 L0 675 Z" fill="#7a3426"/>
+  <path d="M0 500 L240 440 L430 510 L700 430 L930 520 L1200 460 L1200 675 L0 675 Z" fill="#4a261c"/>
+</svg>
